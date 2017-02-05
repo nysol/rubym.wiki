@@ -6,3 +6,6 @@ rake install
 
 ## necessary Library
 libkgmod3
+
+## detail
+[nysol](http://nysol.jp)
