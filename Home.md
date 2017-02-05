@@ -8,4 +8,4 @@ rake install
 libkgmod3
 
 ## detail
-[nysol](http://nysol.jp)
+[nysol](http://www.nysol.jp)
