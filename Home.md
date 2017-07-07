@@ -1,10 +1,7 @@
 # nysol rubygems
 ## simple install
-rake install
 
-or
-
-sudo rake install
+gem install nysol
 
 ## necessary Library
 libkgmod3
