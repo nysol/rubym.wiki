@@ -10,10 +10,11 @@ CSVデータの処理における主な関数として、CSVデータのシー�
 ### 要件
 * Ruby2.0以上
 * MCMD 3.0 ([ここから](https://github.com/nysol/mcmd)インストールする。)
-* rake-compiler (ソースをダウンロードしてインストールする場合に必要となる。gem installの場合は必要ない。)
+* rake-compiler, bundler (ソースをダウンロードしてインストールする場合に必要となる。gem installの場合は必要ない。)
 
 
     $ sudo gem install rake-compiler
+    $ sudo gem install bundler
 
 ### gemによるインストール
     $ sudo gem install nysol
@@ -24,3 +25,26 @@ CSVデータの処理における主な関数として、CSVデータのシー�
     $ cd rubym
     $ rake build
     $ sudo rake install
+
+## チュートリアル
+
+CSVデータの読み書きについての簡単な例を以下に示す。
+まず、CSV書き込みクラスMcsvoutを使ってサンプルデータを作成する。
+以下に示すスクリプトをを**scp1.rb**として保存する。
+    require "nysol/mcmd"
+    dat=[]
+    dat << ["a",1,true]
+    dat << ["a",2,false]
+    dat << ["b",3,true]
+    dat << ["b",4,false]
+    MCMD::Mcsvout.new("f=a,b,c o=data.csv"){|oCSV|
+    	dat.each{|record|
+            oCSV.write(record)
+        }
+    }
+
+実行すると、data.csvができているはずなので確認する。
+
+    $ ruby scp1.rb
+    $ cat data.csv
+    
