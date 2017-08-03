@@ -11,21 +11,24 @@ CSVデータの処理における主な関数として、CSVデータのシー�
 1) Ruby2.0以上
 2) MCMD 3.0 ([ここから](https://github.com/nysol/mcmd)インストールする。)
 3) ソースをダウンロードしてインストールする場合には、以下のruby開発関連パッケージ必要となる。gem installの場合は必要ない。
- 
-
-    $ sudo gem install ruby-dev # centosはruby-devel
-    $ sudo gem install rake-compiler
-    $ sudo gem install bundler
+```
+$ sudo gem install ruby-dev # centosはruby-devel
+$ sudo gem install rake-compiler
+$ sudo gem install bundler
+```
 
 ### gemによるインストール
-    $ sudo gem install nysol
+```
+$ sudo gem install nysol
+```
 
 ### ソースをダウンロードしてインストール
-
-    $ git clone https://github.com/nysol/rubym.git
-    $ cd rubym
-    $ rake build
-    $ sudo rake install
+```
+$ git clone https://github.com/nysol/rubym.git
+$ cd rubym
+$ rake build
+$ sudo rake install
+```
 
 ## チュートリアル
 
