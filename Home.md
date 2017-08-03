@@ -12,6 +12,7 @@ CSVデータの処理における主な関数として、CSVデータのシー�
 2) MCMD 3.0 ([ここから](https://github.com/nysol/mcmd)インストールする。)
 3)ソースをダウンロードしてインストールする場合には、以下のruby開発関連パッケージ必要となる。gem installの場合は必要ない。
 
+
     $ sudo gem install ruby-dev # centosはruby-devel
     $ sudo gem install rake-compiler
     $ sudo gem install bundler
