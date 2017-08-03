@@ -1,13 +1,26 @@
-# nysol rubygems
-## simple install
+# rubymパッケージ: 大規模なCSVファイルを高速に扱うためのrubyパッケージ
 
-gem install nysol
+## 概要
+本ライブラリは、Ruby上でCSVデータを効率的に扱うための関数、容易に並列処理を実現する関数、及びそれらに関連するユーティリティ関数を提供する。 
+CSVデータの処理における主な関数として、CSVデータのシーケンシャルな読み込み関数(Mcsvin)、 および書き込み関数(Mcsvout)、 セル単位でのランダムアクセス(読み込みのみ)を可能とする 関数(Mtable)がある。 
+いずれの関数もCSVの標準仕様である[RFC4180](http://www.ietf.org/rfc/rfc4180.txt)に概ね準拠しており カンマや改行を含む文字列も扱うことができる。 
+並列処理としては、単一のマシン上での利用を前提としたmeach関数がある。配列クラスへのメソッドとして実装されており、each関数に準じた利用が可能である。さらにMPIが利用できるコンピュータクラスタでの利用を前提としたmeachiがあるが、これは[別パッケージ](https://github.com/nysol/meachi)として提供されている。
 
-## necessary Library
-libkgmod3
+## インストール
+### 要件
+* Ruby2.0以上
+* MCMD 3.0 ([ここから](https://github.com/nysol/mcmd)インストールする。)
+* rake-compiler (ソースをダウンロードしてインストールする場合に必要となる。gem installの場合は必要ない。)
 
-## necessary
-ruby-dev or ruby-devel
 
-## detail
-[nysol](http://www.nysol.jp)
+    $ sudo gem install rake-compiler
+
+### gemによるインストール
+    $ sudo gem install nysol
+
+### ソースをダウンロードしてインストール
+
+    $ git clone https://github.com/nysol/rubym.git
+    $ cd rubym
+    $ rake build
+    $ sudo rake install
