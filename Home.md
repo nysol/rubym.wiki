@@ -10,9 +10,9 @@ CSVデータの処理における主な関数として、CSVデータのシー�
 ### 要件
 * Ruby2.0以上
 * MCMD 3.0 ([ここから](https://github.com/nysol/mcmd)インストールする。)
-* rake-compiler, bundler (ソースをダウンロードしてインストールする場合に必要となる。gem installの場合は必要ない。)
+* ソースをダウンロードしてインストールする場合には、以下のruby開発関連パッケージ必要となる。gem installの場合は必要ない。
 
-
+    $ sudo gem install ruby-dev # centosはruby-devel
     $ sudo gem install rake-compiler
     $ sudo gem install bundler
 
